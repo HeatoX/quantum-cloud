@@ -1,0 +1,23 @@
+{
+  "name": "QUANTUM Terminal PRO",
+  "short_name": "QUANTUM PRO",
+  "start_url": "/quantum-cloud/",
+  "scope": "/quantum-cloud/",
+  "display": "standalone",
+  "background_color": "#04060b",
+  "theme_color": "#04060b",
+  "icons": [
+    {
+      "src": "/quantum-cloud/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/quantum-cloud/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

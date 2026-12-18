@@ -1,1 +1,39 @@
-﻿<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="refresh" content="0;url=https://sean-editors-identifier-toward.trycloudflare.com"><title>QUANTUM Cloud PRO</title><style>body{margin:0;min-height:100dvh;display:flex;align-items:center;justify-content:center;background:#04060b;color:#00e5ff;font-family:Inter,system-ui,sans-serif;text-align:center}a{color:#f0b90b}</style><script>location.replace("https://sean-editors-identifier-toward.trycloudflare.com");</script></head><body><div><h2>QUANTUM TERMINAL PRO</h2><p>Conectando al servidor seguro 24/7...</p><p><a href="https://sean-editors-identifier-toward.trycloudflare.com">Abrir manualmente</a></p></div></body></html>
+<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#04060b">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="/quantum-cloud/manifest.json">
+<link rel="icon" href="/quantum-cloud/icon-192.png">
+<link rel="apple-touch-icon" href="/quantum-cloud/icon-192.png">
+<title>QUANTUM Terminal PRO</title>
+<style>
+body{margin:0;min-height:100dvh;display:flex;align-items:center;justify-content:center;background:#04060b;color:#f1f5f9;font-family:Inter,system-ui,sans-serif;padding:20px;text-align:center}
+.card{max-width:360px;width:100%;background:#0b111c;border:1px solid rgba(0,229,255,.28);border-radius:18px;padding:24px}
+h2{margin:10px 0 6px;font-size:18px;background:linear-gradient(90deg,#f0b90b,#00e5ff);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+p{font-size:13px;color:#94a3b8;line-height:1.5}
+.btn{display:block;width:100%;box-sizing:border-box;padding:12px;margin-top:12px;border:none;border-radius:11px;font-weight:800;font-size:14px;cursor:pointer;text-decoration:none}
+.b1{background:linear-gradient(90deg,#00e5ff,#00ffa3);color:#04060b}
+.b2{background:rgba(240,185,11,.14);border:1px solid rgba(240,185,11,.45);color:#f0b90b}
+</style></head><body><div class="card">
+<img src="/quantum-cloud/icon-192.png" width="64" height="64" style="border-radius:16px">
+<h2>QUANTUM Terminal PRO</h2>
+<p id="msg">Conectando al servidor seguro 24/7...</p>
+<button id="btnInst" class="btn b2" style="display:none">📲 Instalar App en Pantalla de Inicio</button>
+<a class="btn b1" href="https://sean-editors-identifier-toward.trycloudflare.com">🚀 Abrir Terminal 24/7</a>
+</div><script>
+if('serviceWorker' in navigator){navigator.serviceWorker.register('/quantum-cloud/sw.js').catch(()=>{});}
+const isInstall = location.search.includes('install=1');
+let _dp = null;
+window.addEventListener('beforeinstallprompt', e => {
+  e.preventDefault(); _dp = e;
+  const b = document.getElementById('btnInst'); b.style.display = 'block';
+  b.onclick = async () => { _dp.prompt(); await _dp.userChoice; _dp = null; };
+});
+if(isInstall){
+  document.getElementById('msg').innerHTML = 'En Chrome Android toca el botón amarillo abajo o menú <b>⋮ → Añadir a pantalla de inicio / Instalar app</b>.';
+}else{
+  location.replace("https://sean-editors-identifier-toward.trycloudflare.com");
+}
+</script></body></html>
